@@ -8,14 +8,12 @@ import {
   Text,
 } from "react-native";
 import ChatBubble from "./ChatBubble";
-
 export default function ChatScreen() {
   const [messages, setMessages] = useState([
     { id: "1", text: "Hello, pwede kaajo", sender: "bot" },
     { id: "2", text: "Hi, pwede makig friend?", sender: "me" },
   ]);
   const [input, setInput] = useState("");
-
   const sendMessage = () => {
     if (input.trim().length === 0) return;
     const newMessage = {
@@ -26,7 +24,6 @@ export default function ChatScreen() {
     setMessages([newMessage, ...messages]);
     setInput("");
   };
-
   return (
     <SafeAreaView style={{ flex: 1, backgroundColor: "white" }}>
       {/* Chat list */}
