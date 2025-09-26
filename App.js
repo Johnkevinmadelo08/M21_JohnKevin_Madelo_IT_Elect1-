@@ -1,15 +1,13 @@
 import React from 'react';
 import { SafeAreaView } from 'react-native';
-//import ColorChangerApp from './ColorChangerApp';
-//import CounterApp from './CounterApp';
-import ChatScreen from "./ChatScreen";
-import CommentSection from "./CommentSection"
+import CounterApp from './CounterApp';
+import ColorChangerApp from './ColorChangerApp';
 
 export default function App() {
   return (
     <SafeAreaView style={{ flex: 1 }}>
-      <CommentSection />
-      <ChatScreen />
+      <CounterApp/>
+      <ColorChangerApp/>
     </SafeAreaView>
   );
 }
